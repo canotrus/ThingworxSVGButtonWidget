@@ -1,0 +1,47 @@
+/* Place custom CSS styling for svg button widget at runtime in this file */
+
+.widget-SVGButton {
+	width: auto;
+	height: auto;
+	display: block;
+	overflow: hidden;
+	cursor: pointer;
+	outline: none;
+	border: 2px solid transparent;
+	border-radius: 4px;
+	transition: all 0.2s ease;
+}
+
+.widget-SVGButton:hover {
+	background-color: rgba(0, 0, 0, 0.05);
+	border-color: rgba(0, 0, 0, 0.1);
+}
+
+.widget-SVGButton:focus {
+	outline: none;
+	border-color: transparent;
+	box-shadow: none;
+}
+
+.widget-SVGButton:active {
+	background-color: rgba(0, 0, 0, 0.1);
+	transform: translateY(1px);
+}
+
+.widget-SVGButton.disabled {
+	cursor: not-allowed;
+	opacity: 0.5;
+	pointer-events: none;
+}
+
+.widget-SVGButton.disabled:hover {
+	background-color: transparent;
+	border-color: transparent;
+	transform: none;
+}
+
+svg {
+	width: 100%; 
+	height: 100%;
+	pointer-events: none;
+}

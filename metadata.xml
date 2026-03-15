@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<Entities>
+    <ExtensionPackages>
+        <ExtensionPackage dependsOn="" description="" minimumThingWorxVersion="9.0.0" name="SVGButton" 
+        packageVersion="1.0.13" vendor="CanOtrus"> 
+        </ExtensionPackage>
+    </ExtensionPackages>
+    <Widgets>
+        <Widget name="SVGButton">
+            <UIResources>
+                <FileResource description="" file="SVGButton.ide.js" isDevelopment="true" isRuntime="false" type="JS"/>
+                <FileResource description="" file="SVGButton.ide.css" isDevelopment="true" isRuntime="false" type="CSS"/>
+                <FileResource description="" file="SVGButton.runtime.js" isDevelopment="false" isRuntime="true" type="JS"/>
+                <FileResource description="" file="SVGButton.runtime.css" isDevelopment="false" isRuntime="true" type="CSS"/>
+            </UIResources>
+        </Widget>
+    </Widgets>
+</Entities>
